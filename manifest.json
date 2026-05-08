@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Simple HTTP Proxy Toggle",
+  "version": "1.0.0",
+  "description": "Toggle an HTTP proxy (with optional user:pass) for all Chrome traffic.",
+  "permissions": [
+    "proxy",
+    "storage",
+    "webRequest",
+    "webRequestAuthProvider"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Proxy Toggle",
+    "default_popup": "popup.html"
+  }
+}
